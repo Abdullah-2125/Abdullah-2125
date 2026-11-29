@@ -115,13 +115,21 @@ I build **websites that rank** — where polished web development meets practica
 - Building **Next.js / MERN** download and landing sites that convert search into visits
 - Improving testing, documentation and deployment quality across projects
 
-## 🐍 ABDULLAH SHAHID
+## 🐍 The Snake Eats My Name
 
 <p align="center">
-  <img src="abdullah-snake.svg" alt="Snake eating ABDULLAH SHAHID" width="100%">
+  <img src="assets/snake-eats-name.svg" alt="A snake eating the name Abdullah Shahid, one letter at a time" width="100%">
 </p>
 
-<sub>The snake above is generated from this account's contributions. A GitHub Action in <code>.github/workflows/snake.yml</code> regenerates <code>abdullah-snake.svg</code> daily from real contribution data — the file in the repo now is the first version, and the Action will replace it with the live contribution snake on its next run.</sub>
+<sub>The snake above slithers through my name — each letter turns green as it is bitten, then fades, and the name returns at the end of the loop. It lives in <code>assets/snake-eats-name.svg</code>, so the daily contribution workflow never overwrites it.</sub>
+
+### My Contributions
+
+<p align="center">
+  <img src="abdullah-snake.svg" alt="Contribution snake for Abdullah Shahid" width="100%">
+</p>
+
+<sub>The contribution snake above is generated from this account's real contributions. A GitHub Action in <code>.github/workflows/snake.yml</code> regenerates <code>abdullah-snake.svg</code> daily — the file in the repo now is the first version, and the Action will replace it with the live contribution snake on its next run.</sub>
 
 ## Portfolio Principles
 
